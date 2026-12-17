@@ -1,0 +1,15 @@
+services:
+  tests:
+    build:
+      context: .
+    environment:
+      BASE_URL: ${BASE_URL:-https://demoqa.com}
+      BROWSER: ${BROWSER:-chromium}
+      WORKERS: ${WORKERS:-2}
+      RETRIES: ${RETRIES:-1}
+      HEADLESS: 'true'
+      REPORTS_DIR: reports
+    volumes:
+      - ./reports:/app/reports
+    ipc: host
+    init: true

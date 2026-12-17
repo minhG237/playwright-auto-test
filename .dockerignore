@@ -1,0 +1,9 @@
+node_modules
+reports
+test-results
+playwright-report
+.git
+.env
+.DS_Store
+bootstrap.sh
+bootstrap.ps1
